@@ -3,7 +3,7 @@
 Single-GPU, single-arch sglang wheels with no nvcc at run time, published as GitHub releases of this fork. The design
 is `docs/ARCHITECTURE.md` in [zbrad/tuned-common](https://github.com/zbrad/tuned-common) (requirement IDs below refer to
 it), and the scripts follow zbrad/vllm's `tuned/`. Shared logic is vendored as `tuned/common.sh`, hardware and toolkit
-facts as `tuned/common-data/`; keep both current with `tuned/sync-common.sh check|sync`. Repo settings are in
+facts as `tuned/common-data/`; keep both current with tuned-common's `tools/vendor.py`. Repo settings are in
 `tuned/repo.env`. Only `gb10` (DGX Spark, sm_121a) with `cu134` is set up. **Status: scripts written, not yet built.**
 
 ## Flow
